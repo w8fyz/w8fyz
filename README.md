@@ -17,7 +17,6 @@
 
 - AS Number: [216147](https://bgp.tools/as/216147)
 - NameMC: [Fyzil](https://fr.namemc.com/profile/Fyzil.1)
-- TaleName: [fyz](https://talename.net/fyz)
-- NeedGF: [fyz](https://talename.net/fyz)
+- NeedGF: [fyz](https://need.gf/fyz)
   
 #### > [chat with me here](https://discord.gg/w8)
