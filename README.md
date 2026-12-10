@@ -11,7 +11,7 @@
 - [Fiber](https://github.com/w8fyz/Fiber) Creator & Maintainer
 - [w8](https://discord.gg/w8) Founder & Owner
 - [need.gf](https://need.gf) Founder & Owner
-- [nocta.li](https://nocta.li) Founder (Coming Soon)
+- [nocta.li](https://nocta.li) Founder & Owner
 
 #### More infos:
 
